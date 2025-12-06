@@ -1,0 +1,24 @@
+[project]
+name = "code-agent-demo"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "MSK", email = "msk123@foxmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "httpx[socks]>=0.28.1",
+    "jinja2>=3.1.6",
+    "langchain-mcp-adapters>=0.1.14",
+    "langchain[openai]>=1.1.2",
+    "langgraph>=1.0.4",
+    "pexpect>=4.9.0",
+    "pydantic>=2.12.5",
+    "rich>=14.2.0",
+    "textual>=6.7.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.15,<0.10.0"]
+build-backend = "uv_build"

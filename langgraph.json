@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "coding_agent": "./src/code_agent_demo/agents/coding_agent.py:coding_agent"
+  },
+  "env": ".env"
+}
+
